@@ -1,0 +1,31 @@
+body {
+  background-color: #d9eafc;
+}
+h1 {
+  color: red;
+  background-color: pink;
+}
+h2 {
+  color: #f60;
+  background-color: lightsalmon;
+}
+h3 {
+    color: #fab637;
+    background-color: lightyellow;
+}
+h4 {
+    color: #00ff0080;
+    background-color: #e3ffe4;
+}
+h5 {
+    color: #37a;
+    background-color: lightblue;
+}
+h6 {
+    color: rgb(202, 32, 245);
+    background-color: plum;
+}
+p {
+    color: rgba(252, 68, 130, 0.5);
+    background-color: lightpink;
+}
